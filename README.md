@@ -1,4 +1,4 @@
-# MIA-Prompt# MIA-Prompt
+# MIA-Prompt
 Modality-Missing-Aware Instance-Adaptive Prompt Learning for Multimodal Remote Sensing Semantic Segmentation
 
 ## Abstract
